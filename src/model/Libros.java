@@ -8,8 +8,6 @@ public class Libros {
   private String estado;
 
   //Constructor vacio.
-  public Libros() {
-  }
 
   //Constructor
   public Libros(int isbm, String titulo, String autor, String categoria, String estado) {
